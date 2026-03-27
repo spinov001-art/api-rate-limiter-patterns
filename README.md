@@ -104,6 +104,16 @@ window = SlidingWindow(100, 60)
 - [Awesome Web Scraping](https://github.com/spinov001-art/awesome-web-scraping) — Scraping tools with built-in rate limiting
 - [API Monetization Guide](https://github.com/spinov001-art/api-monetization-guide)
 
+
+
+---
+
+## Author
+
+Built by Alex Spinov — production-grade web scrapers and data tools.
+
+- [88+ scrapers on Apify](https://apify.com/knotless_cadence) | Email: **spinov001@gmail.com**
+
 ## License
 
 MIT
